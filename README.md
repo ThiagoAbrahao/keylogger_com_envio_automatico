@@ -21,9 +21,10 @@ Consulte a árvore de arquivos atual diretamente na aba **Code** do GitHub para 
    git clone [https://github.com/ThiagoAbrahao/keylogger_com_envio_automatico.git](https://github.com/ThiagoAbrahao/keylogger_com_envio_automatico.git)
    cd keylogger_com_envio_automatico
 
-   Considerações de Segurança e Mitigação
-Monitoramento de APIs e hooks: EDRs e sistemas operacionais modernos monitoram hooks globais de entrada e injeção entre processos.
+## Considerações de Segurança e Mitigação
+   
+-Monitoramento de APIs e hooks: EDRs e sistemas operacionais modernos monitoram hooks globais de entrada e injeção entre processos.
 
-Controle de egress (DLP / Firewall): Restringir destinos de rede e exigir autenticação/TLS reduz o risco de exfiltração não autorizada.
+-Controle de egress (DLP / Firewall): Restringir destinos de rede e exigir autenticação/TLS reduz o risco de exfiltração não autorizada.
 
-Higiene de credenciais: Nunca faça commit de tokens, senhas SMTP, webhooks ou chaves de API no repositório; use variáveis de ambiente ou cofres de segredos.
+-Higiene de credenciais: Nunca faça commit de tokens, senhas SMTP, webhooks ou chaves de API no repositório; use variáveis de ambiente ou cofres de segredos.
